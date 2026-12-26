@@ -1,0 +1,61 @@
+/* Site d'Islem Ben Haj : thème lilas */
+* { margin: 0; padding: 0; }
+body { font-family: "Trebuchet MS", Verdana, sans-serif; line-height: 170%; color: #4A4054; background-color: #FBF8FD; }
+h1, h2, h3, h4, legend { font-family: Georgia, serif; font-weight: normal; color: #6E4C91; }
+
+header { background-color: #EBDDF5; text-align: center; padding: 35px 0 0 0; }
+header h1 { font-size: 2.3em; font-style: italic; }
+nav { overflow: hidden; max-width: 1000px; margin: auto; padding: 20px 0 0 0; }
+nav li { float: left; width: 10%; list-style-type: none; }
+nav a { float: left; width: 100%; padding: 10px 0; font-size: 0.85em; text-decoration: none; border-bottom: 3px solid #EBDDF5; }
+nav a:link, nav a:visited { color: #6E4C91; }
+nav a:hover, nav a:focus { background-color: #FBF8FD; border-bottom: 3px solid #A67CC5; }
+nav ul { overflow: hidden; }
+
+main { max-width: 820px; margin: auto; padding: 30px 20px; }
+section { overflow: hidden; margin: 0 0 40px 0; }
+h2 { font-size: 1.6em; text-align: center; padding: 0 0 8px 0; margin: 0 0 20px 0; border-bottom: 1px solid #D9C4EA; }
+article { overflow: hidden; background-color: white; border: 1px solid #EBDDF5; border-radius: 16px; padding: 20px; margin: 15px 0; }
+h3 { font-size: 1.2em; margin: 0 0 8px 0; }
+h4 { font-style: italic; }
+p { margin: 8px 0; }
+ul, ol { padding: 0 0 0 22px; }
+nav ul { padding: 0; }
+hr { border: none; }
+a:link { color: #7D55A6; }
+a:visited { color: #9B6B9E; }
+a:hover { color: #B0508A; }
+
+figure { text-align: center; margin: 18px 0; }
+img { max-width: 90%; border-radius: 16px; }
+figcaption { font-family: Georgia, serif; font-size: 0.85em; font-style: italic; color: #8A7699; }
+#accueil { text-align: center; }
+#accueil article { border: none; background-color: #FBF8FD; }
+#accueil img { width: 220px; border-radius: 50%; border: 6px solid #EBDDF5; }
+
+.annee { background-color: #EBDDF5; color: #6E4C91; padding: 3px 12px; border-radius: 12px; }
+.statut { color: #6E4C91; font-style: italic; }
+
+table { width: 100%; margin: 15px 0; background-color: white; }
+th, td { padding: 12px; border-bottom: 1px solid #EBDDF5; text-align: left; }
+th { background-color: #EBDDF5; color: #6E4C91; }
+tr:hover td { background-color: #F6EFFB; }
+
+fieldset { background-color: white; border: 1px solid #D9C4EA; border-radius: 16px; padding: 15px 20px; margin: 10px 0; }
+legend { padding: 0 8px; }
+input[type="text"], input[type="email"], textarea { width: 90%; padding: 10px; border: 1px solid #D9C4EA; border-radius: 10px; font-family: Verdana, sans-serif; }
+input:focus, textarea:focus { border-color: #8E63B5; background-color: #F6EFFB; }
+input[type="submit"], input[type="reset"], button { background-color: #7D55A6; color: white; border: 1px solid #7D55A6; border-radius: 20px; padding: 10px 24px; margin: 5px; cursor: pointer; }
+input[type="submit"]:hover, input[type="reset"]:hover, button:hover { background-color: #5F3D82; }
+#resultat { background-color: white; border: 2px solid #D9C4EA; border-radius: 16px; padding: 25px; }
+#score { text-align: center; font-size: 1.5em; }
+
+footer { background-color: #EBDDF5; color: #6E4C91; text-align: center; font-size: 0.85em; padding: 18px; }
+
+@media only screen and (max-width: 1024px) {
+    nav li { width: 20%; }
+}
+@media only screen and (max-width: 600px) {
+    nav li { width: 33%; }
+    header h1 { font-size: 1.7em; }
+}
